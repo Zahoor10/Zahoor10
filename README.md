@@ -15,4 +15,4 @@ Python, SQL, pandas, scikit-learn, FastAPI, Streamlit, Kafka, AWS, JavaScript, G
 
 **Reach me**
 
-zahooriqbalzt@gmail.com
+zahooriqbalzt@gmail.com · [LinkedIn](https://www.linkedin.com/in/mohammed-zahoor-b68566219/)
